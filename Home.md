@@ -1,7 +1,7 @@
 Welcome to the ExerciseN1 wiki!
 
-App Running
+App Running/n
 https://github.com/SeshuVarma/ExerciseN1/wiki/App-Running
 
-Database Console
+Database Console/n
 https://github.com/SeshuVarma/ExerciseN1/wiki/Database-Console
