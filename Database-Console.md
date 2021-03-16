@@ -1,4 +1,4 @@
-## 1. Sign in to your mongoDb Atlas account using the url https://account.mongodb.com/account/login
+1. Sign in to your mongoDb Atlas account using the url https://account.mongodb.com/account/login
 
 2. Create new project
 
