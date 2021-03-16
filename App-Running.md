@@ -10,7 +10,7 @@
 
 ## Step 3: Create database for this app using mongodb atlas and also create collection and insert data into the collection by following the steps in the given URL
 
------------
+https://github.com/SeshuVarma/ExerciseN1/wiki/Database-Console
 
 ## Step 4: Retrieve data created from the database and it can be verified by using the localhost/db url
 
